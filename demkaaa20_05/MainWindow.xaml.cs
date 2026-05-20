@@ -24,5 +24,25 @@ namespace demkaaa20_05
         {
             InitializeComponent();
         }
+
+        private void AddButton(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void EditButton(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void DeleteButton(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void ExitButton(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
